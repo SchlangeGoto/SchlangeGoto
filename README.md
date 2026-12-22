@@ -17,8 +17,6 @@
 
 *"I don't just use technology — I live it."*
 
-<p><a href="https://kkazi.dev/"><strong>Kazimir Kerekes — kkazi.dev</strong></a> · Software / Systems · Vienna</p>
-
 </div>
 
 ---
@@ -28,8 +26,7 @@
 ```python
 class TechEnthusiast:
     def __init__(self):
-        self.name         = "Kazimir Kerekes"
-        self.alias        = "kkazi / SchlangeGoto"
+        self.name         = "SchlangeGoto"
         self.age          = 16
         self.location     = "Vienna, Austria"
         self.school       = "HTL Rennweg — IT Department (Year 3)"
@@ -212,7 +209,6 @@ LANGUAGES ───────────────────────�
 
 ```javascript
 const socials = {
-    website:   "kkazi.dev",
     email:     "contact@kkazi.dev",
     instagram: "@kazi.goto",
     discord:   "SchlangeGoto",
@@ -230,7 +226,7 @@ const lookingFor = [
 
 <div align="center">
 
-[kkazi.dev](https://kkazi.dev/) · [contact@kkazi.dev](mailto:contact@kkazi.dev) · [@kazi.goto](https://instagram.com/kazi.goto) · [discord](https://discord.com/users/808417880429166682)
+[contact@kkazi.dev](mailto:contact@kkazi.dev) · [@kazi.goto](https://instagram.com/kazi.goto) · [discord](https://discord.com/users/808417880429166682)
 
 </div>
 
