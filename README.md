@@ -187,18 +187,18 @@ Technology isn't just my hobby it's literally how I think
 $ metrics --since="12 months"
 
 ACTIVITY ───────────────────────────────────────────────────────────────
-  commits            746     contributions       841
-  pull requests       90     current streak   5 days
+  commits            747     contributions       842
+  pull requests       90     current streak   6 days
   public repos         6     longest streak  12 days
 
-  since 2024 · last public push 2026-12-21
+  since 2024 · last public push 2026-12-22
 
-LANGUAGES ─────────────────────────────────────── 1.99 MB · 12 languages
-  TypeScript  ████████████████████████████████████████████████  42.2%
-  Python      ███████████████████████████████████               30.6%
+LANGUAGES ─────────────────────────────────────── 2.00 MB · 12 languages
+  TypeScript  ████████████████████████████████████████████████  42.0%
+  Python      ███████████████████████████████████               30.5%
   CSS         ███████████                                        9.8%
-  Shell       █████████                                          8.3%
-  Lua         ████                                               3.8%
+  Shell       ██████████                                         8.7%
+  Lua         ████                                               3.7%
   Java        ███                                                2.7%
 ```
 <!-- METRICS:END -->
