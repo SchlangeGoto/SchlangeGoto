@@ -155,31 +155,6 @@ $ tree ~/projects/active/
 
 ---
 
-## 🔥 WHAT DRIVES ME
-
-<details>
-<summary><b>▶ expand // what_drives_me.txt</b></summary>
-
-<br>
-
-I'm obsessed with EVERYTHING in tech. Not just interested, obsessed. If it has circuits, writes code, connects to a network, or moves mechanical parts, I want to understand it.
-
-**My dream setup** If money wasn't an issue:
-- 3× server racks with enterprise networking gear
-- Professional audio/video production studio
-- Complete electronics lab
-- 3D printer farm for prototyping
-- Smart home automation for every device
-- Unlimited microcontrollers for IoT projects
-
-**The reality** I'm 16, still in school, money is tight. But that won't stop me from learning everything I can and building whatever's possible with what I have.
-
-Technology isn't just my hobby it's literally how I think
-
-</details>
-
----
-
 ## 📊 METRICS.LOG
 
 <!-- METRICS:START -->
