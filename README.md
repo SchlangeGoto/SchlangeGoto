@@ -19,11 +19,11 @@
 
 ## about
 
-I'm 16, from Vienna, and in my 3rd year at HTL Rennweg (IT, 3CI). SchlangeGoto is just my usual username.
+I'm 16 and from Vienna. I'm in my 3rd year at HTL Rennweg (IT, 3CI). SchlangeGoto is just my usual username.
 
-Most of my free time goes into my homelab: a Proxmox server with a few Linux VMs, plus some Cisco gear I use to learn for CCNA. I also mess with 3D printing, custom keyboards, Arduino and random hardware projects. Outside of tech I'm into karting, football and skiing.
+Most of my free time goes into my homelab. It's a Proxmox server with a few Linux VMs, plus some Cisco gear I use to learn for CCNA. I also mess with 3D printing, Arduino and custom keyboards. Random hardware projects too. Outside of tech I'm into karting, football and skiing.
 
-I mostly write Java, TypeScript and Python. For web stuff that's Next.js, React and Tailwind. Still learning C and Bash. No big plan for after HTL yet, I just like building stuff and figuring out why it stopped working.
+Most of the code I write is Java, TypeScript or Python. For web stuff I use Next.js and React, mostly with Tailwind. Still learning C and Bash. No big plan for after HTL yet. I just like building stuff and figuring out why it broke.
 
 ## stuff I use
 
@@ -36,11 +36,11 @@ I mostly write Java, TypeScript and Python. For web stuff that's Next.js, React 
 
 ## projects
 
-- **[open-print-dashboard](https://github.com/SchlangeGoto/open-print-dashboard)**: self-hosted dashboard for Bambu Lab 3D printers. Python, Next.js, PostgreSQL and the Bambu REST API.
-- **home-lab-infrastructure**: my Proxmox server, hardware, network gear and experiments.
-- **ms-gnk-dart-blaster**: dart blaster build with MOSFETs, solenoids, brushless motors, a microcontroller and 3D-printed parts.
-- **portfolio-website**: my portfolio site, built with Next.js, React and Tailwind.
-- **school-projects**: assignments and experiments from school.
+- **[open-print-dashboard](https://github.com/SchlangeGoto/open-print-dashboard)**: dashboard for Bambu Lab 3D printers. Python backend, Next.js frontend, PostgreSQL and the Bambu REST API.
+- **home-lab-infrastructure**: my Proxmox server. Also the hardware, network gear and experiments around it.
+- **ms-gnk-dart-blaster**: dart blaster build. MOSFETs, solenoids, brushless motors, a microcontroller and 3D-printed parts.
+- **portfolio-website**: my portfolio site. Next.js, React, Tailwind.
+- **school-projects**: school assignments and experiments.
 
 ## stats
 
@@ -71,4 +71,4 @@ LANGUAGES ───────────────────────�
 - **Instagram:** [@kazi.goto](https://instagram.com/kazi.goto)
 - **Discord:** [SchlangeGoto](https://discord.com/users/808417880429166682)
 
-If you want to ask something, have a project idea or just found a cool link, message me.
+If you want to ask something or have a project idea, just message me. Or send a cool link.
