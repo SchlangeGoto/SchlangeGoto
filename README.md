@@ -1,161 +1,48 @@
 <div align="center">
 
 ```
-▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-█                                                                       █
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█                                                                      █
 █   ████████╗███████╗ ██████╗██╗  ██╗    ███████╗███╗   ██╗████████╗   █
 █   ╚══██╔══╝██╔════╝██╔════╝██║  ██║    ██╔════╝████╗  ██║╚══██╔══╝   █
 █      ██║   █████╗  ██║     ███████║    █████╗  ██╔██╗ ██║   ██║      █
 █      ██║   ██╔══╝  ██║     ██╔══██║    ██╔══╝  ██║╚██╗██║   ██║      █
 █      ██║   ███████╗╚██████╗██║  ██║    ███████╗██║ ╚████║   ██║      █
 █      ╚═╝   ╚══════╝ ╚═════╝╚═╝  ╚═╝    ╚══════╝╚═╝  ╚═══╝   ╚═╝      █
-█                                                                       █
-█              [ 16 y/o  |  HTL Rennweg  |  Vienna ]               █
-█                                                                       █
-▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+█                                                                      █
+█                [ 16 y/o  |  HTL Rennweg  |  Vienna ]                 █
+█                                                                      █
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
 ```
-
-*"I don't just use technology — I live it."*
 
 </div>
 
----
+## about
 
-## ⚡ SYSTEM.INIT()
+I'm 16, from Vienna, and in my 3rd year at HTL Rennweg (IT, 3CI). SchlangeGoto is just my usual username.
 
-```python
-class TechEnthusiast:
-    def __init__(self):
-        self.name         = "SchlangeGoto"
-        self.age          = 16
-        self.location     = "Vienna, Austria"
-        self.school       = "HTL Rennweg — IT Department (Year 3)"
-        self.passion_level = float('inf')
+Most of my free time goes into my homelab. It's a Proxmox server with a few Linux VMs, plus some Cisco gear I use to learn for CCNA. I also mess with 3D printing, custom keyboards, Arduino and random hardware projects. Outside of tech I'm into karting, football and skiing.
 
-        self.obsessions = {
-            "networking":  ["Cisco", "routing", "switching", "infrastructure"],
-            "development": ["web", "modding", "software", "microcontrollers"],
-            "hardware":    ["custom keyboards", "nerf mods", "3D printing"],
-            "media":       ["audio engineering", "video production", "design"],
-            "sports":      ["karting", "football", "skiing"]
-        }
+I write Java, TypeScript and Python. On the web side that's mostly Next.js, React and Tailwind. Still learning C and Bash. No big plan for after HTL yet. I just like building stuff and figuring out why it stopped working.
 
-    def philosophy(self):
-        return "Jack of all trades. Hero of every kingdom, sovereign of none."
+## stuff I use
 
-    def current_mission(self):
-        return "I would like to know, but I dont"
+- **Languages:** Java, TypeScript, Python, a bit of C and Bash
+- **Web:** Next.js, React, Tailwind
+- **Systems:** Linux (Ubuntu, Arch, Debian), Docker, VMware, Proxmox, Git
+- **Networking:** Cisco, routing, switching, CCNA, enterprise setups
+- **Hardware and 3D:** Arduino, custom keyboards, 3D printing, Fusion 360, Blockbench
+- **Media:** Adobe, Ableton
 
-me = TechEnthusiast()
-```
+## projects
 
----
+- **[open-print-dashboard](https://github.com/SchlangeGoto/open-print-dashboard)**: self-hosted dashboard for Bambu Lab 3D printers. Python, Next.js, PostgreSQL, Tailwind, shadcn and the Bambu REST API.
+- **home-lab-infrastructure**: my Proxmox server, hardware, network gear and experiments.
+- **ms-gnk-dart-blaster**: dart blaster build with MOSFETs, solenoids, brushless motors, a microcontroller and 3D-printed parts.
+- **portfolio-website**: my portfolio site, built with Next.js, React and Tailwind.
+- **school-projects**: assignments and experiments from school.
 
-## 🔧 TECH.STACK
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**`💾` Languages**
-
-```javascript
-const languages = {
-    primary:  ["Java", "TypeScript", "Python"],
-    web:      ["React", "Tailwind", "Next.js"],
-    learning: ["C", "Bash"]
-};
-```
-
-</td>
-<td width="50%" valign="top">
-
-**`🌐` Networking**
-
-```yaml
-expertise:
-  devices:   [Cisco]
-  concepts:  [Everything you need]
-  in work:   [CCNA, Enterprise Setup]
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**`⚙️` Systems & DevOps**
-
-```bash
-$ cat /etc/tech-stack
-  Linux (Ubuntu, Arch, Debian)
-  Docker
-  VMware & Proxmox
-  Git
-```
-
-</td>
-<td width="50%" valign="top">
-
-**`🎨` Creative & Hardware**
-
-```css
-.creative-tools {
-    design:   Adobe;
-    3d:       Blockbench, Fusion360;
-    hardware: Arduino, Custom Keebs;
-    music:    Ableton;
-}
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ PROJECTS.DIR
-
-```bash
-$ tree ~/projects/active/
-
-~/projects/active/
-├── home-lab-infrastructure/
-│   ├── server-hardware
-│   ├── proxmox
-│   ├── networking-gear
-│   └── experimenting
-│
-├── portfolio-website/
-│   ├── next.js
-│   ├── react
-│   └── tailwind
-│
-├── school-projects/
-│   ├── assignments
-│   └── experiments
-│
-├── open-print-dashboard/
-│   ├── python
-│   ├── next.js
-│   ├── postgresql
-│   ├── tailwind
-│   ├── shadcn
-│   └── bambu rest api
-│
-└── ms-gnk-dart-blaster/
-    ├── mosfets
-    ├── solenoids
-    ├── brushless-motors
-    ├── microcontroller
-    └── 3d-printing
-
-
-```
-
----
-
-## 📊 METRICS.LOG
+## stats
 
 <!-- METRICS:START -->
 ```text
@@ -178,46 +65,10 @@ LANGUAGES ───────────────────────�
 ```
 <!-- METRICS:END -->
 
----
+## contact
 
-## 🌐 CONNECT
+- **Mail:** [contact@kkazi.dev](mailto:contact@kkazi.dev)
+- **Instagram:** [@kazi.goto](https://instagram.com/kazi.goto)
+- **Discord:** [SchlangeGoto](https://discord.com/users/808417880429166682)
 
-```javascript
-const socials = {
-    email:     "contact@kkazi.dev",
-    instagram: "@kazi.goto",
-    discord:   "SchlangeGoto",
-    linkedin:  "Coming Soon™"
-};
-
-// Open to:
-const lookingFor = [
-    "Cool project collaborations",
-    "Tech discussions",
-    "Learning opportunities",
-    "Building something awesome together"
-];
-```
-
-<div align="center">
-
-[contact@kkazi.dev](mailto:contact@kkazi.dev) · [@kazi.goto](https://instagram.com/kazi.goto) · [discord](https://discord.com/users/808417880429166682)
-
-</div>
-
----
-
-<div align="center">
-
-```
-▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-█                                                               █
-█   "The best way to predict the future is to build it."       █
-█                                                               █
-█                  Let's build something insane.               █
-█                                                               █
-█                     — probably someone                       █
-▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
-```
-
-</div>
+If you have a question, a project idea or a cool link, just message me.
