@@ -40,7 +40,7 @@ class TechEnthusiast:
         }
 
     def philosophy(self):
-        return "jack of all trades, master of none"
+        return "Jack of all trades. Hero of every kingdom, sovereign of none."
 
     def current_mission(self):
         return "I would like to know, but I dont"
