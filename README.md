@@ -15,7 +15,7 @@
 ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
 ```
 
-*"I don't just use technology — I live it."*
+*"I like building stuff and figuring out why it broke."*
 
 </div>
 
@@ -29,14 +29,13 @@ class TechEnthusiast:
         self.name         = "SchlangeGoto"
         self.age          = 16
         self.location     = "Vienna, Austria"
-        self.school       = "HTL Rennweg — IT Department (Year 3)"
-        self.passion_level = float('inf')
+        self.school       = "HTL Rennweg, IT (3CI)"
 
         self.obsessions = {
-            "networking":  ["Cisco", "routing", "switching", "infrastructure"],
-            "development": ["web", "modding", "software", "microcontrollers"],
+            "networking":  ["Cisco", "routing", "switching"],
+            "development": ["web", "modding", "microcontrollers"],
             "hardware":    ["custom keyboards", "nerf mods", "3D printing"],
-            "media":       ["audio engineering", "video production", "design"],
+            "media":       ["Adobe", "Ableton"],
             "sports":      ["karting", "football", "skiing"]
         }
 
@@ -74,9 +73,9 @@ const languages = {
 
 ```yaml
 expertise:
-  devices:   [Cisco]
-  concepts:  [Everything you need]
-  in work:   [CCNA, Enterprise Setup]
+  devices:    [Cisco]
+  topics:     [routing, switching]
+  working on: [CCNA, enterprise setups]
 ```
 
 </td>
@@ -102,8 +101,8 @@ $ cat /etc/tech-stack
 ```css
 .creative-tools {
     design:   Adobe;
-    3d:       Blockbench, Fusion360;
-    hardware: Arduino, Custom Keebs;
+    3d:       Blockbench, Fusion 360;
+    hardware: Arduino, custom keyboards;
     music:    Ableton;
 }
 ```
@@ -190,12 +189,11 @@ const socials = {
     linkedin:  "Coming Soon™"
 };
 
-// Open to:
+// open to:
 const lookingFor = [
-    "Cool project collaborations",
-    "Tech discussions",
-    "Learning opportunities",
-    "Building something awesome together"
+    "project ideas",
+    "random tech talk",
+    "cool links"
 ];
 ```
 
@@ -212,11 +210,9 @@ const lookingFor = [
 ```
 ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 █                                                               █
-█   "The best way to predict the future is to build it."       █
+█                   "It works on my machine."                   █
 █                                                               █
-█                  Let's build something insane.               █
-█                                                               █
-█                     — probably someone                       █
+█                          probably me                          █
 ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
 ```
 
