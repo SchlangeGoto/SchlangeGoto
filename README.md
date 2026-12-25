@@ -21,12 +21,6 @@
 
 ---
 
-## 🧭 HOW.I.WORK
-
-Student in Vienna. I work on my projects in bursts around school and breaks, so some weeks are quiet and then a lot lands at once. OpenPrintDash is my main solo project right now. I'm starting to contribute to projects I use, so feedback is welcome.
-
----
-
 ## ⚡ SYSTEM.INIT()
 
 ```python
@@ -36,6 +30,9 @@ class TechEnthusiast:
         self.age          = 16
         self.location     = "Vienna, Austria"
         self.school       = "HTL Rennweg, IT (3CI)"
+        self.rhythm       = "bursts around school and breaks"
+        self.main_project = "OpenPrintDash (solo)"
+        self.now          = "starting to contribute to projects I use"
 
         self.obsessions = {
             "networking":  ["Cisco", "routing", "switching"],
@@ -50,6 +47,9 @@ class TechEnthusiast:
 
     def current_mission(self):
         return "I would like to know, but I dont"
+
+    def how_i_work(self):
+        return "Some weeks are quiet, then a lot lands at once. Feedback is welcome."
 
 me = TechEnthusiast()
 ```
