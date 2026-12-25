@@ -21,6 +21,12 @@
 
 ---
 
+## 🧭 HOW.I.WORK
+
+Student in Vienna. I work on my projects in bursts around school and breaks, so some weeks are quiet and then a lot lands at once. OpenPrintDash is my main solo project right now. I'm starting to contribute to projects I use, so feedback is welcome.
+
+---
+
 ## ⚡ SYSTEM.INIT()
 
 ```python
