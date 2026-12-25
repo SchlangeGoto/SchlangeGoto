@@ -30,6 +30,9 @@ class TechEnthusiast:
         self.age          = 16
         self.location     = "Vienna, Austria"
         self.school       = "HTL Rennweg, IT (3CI)"
+        self.rhythm       = "bursts around school and breaks"
+        self.main_project = "OpenPrintDash (solo)"
+        self.now          = "starting to contribute to projects I use"
 
         self.obsessions = {
             "networking":  ["Cisco", "routing", "switching"],
@@ -44,6 +47,9 @@ class TechEnthusiast:
 
     def current_mission(self):
         return "I would like to know, but I dont"
+
+    def how_i_work(self):
+        return "Some weeks are quiet, then a lot lands at once. Feedback is welcome."
 
 me = TechEnthusiast()
 ```
