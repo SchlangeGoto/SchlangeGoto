@@ -167,8 +167,8 @@ $ tree ~/projects/active/
 $ metrics --since="12 months"
 
 ACTIVITY ───────────────────────────────────────────────────────────────
-  commits            819     contributions       989
-  pull requests      149     current streak  11 days
+  commits            824     contributions       994
+  pull requests      149     current streak   1 days
   public repos         7     longest streak  12 days
 
   since 2024 · last public push 2026-12-28
