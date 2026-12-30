@@ -167,11 +167,11 @@ $ tree ~/projects/active/
 $ metrics --since="12 months"
 
 ACTIVITY ───────────────────────────────────────────────────────────────
-  commits            824     contributions       994
-  pull requests      149     current streak   1 days
-  public repos         7     longest streak  12 days
+  commits            830     contributions      1008
+  pull requests      157     current streak  14 days
+  public repos         7     longest streak  14 days
 
-  since 2024 · last public push 2026-12-28
+  since 2024 · last public push 2026-12-30
 
 LANGUAGES ─────────────────────────────────────── 2.31 MB · 12 languages
   TypeScript  ████████████████████████████████████████████████  42.4%
